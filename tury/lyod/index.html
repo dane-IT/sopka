@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Разрешение на переход между страницами. Здесь, а не в стилях: страницу могут показать раньше, чем загрузятся стили -->
+  <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+  
+  <title>Лёд Байкала: тур на 6 дней, Байкал | SOPKA</title>
+  <meta name="description" content="Прозрачный лёд Малого Моря, торосы и ледяные наплески на скалах. Сезон: февраль–март, группа до 12 человек, от 78 000 ₽.">
+
+  <link rel="expect" href="#lead" blocking="render">
+  <link rel="canonical" href="https://dane-it.github.io/sopka/tury/lyod/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Лёд Байкала: тур на 6 дней, Байкал | SOPKA">
+  <meta property="og:description" content="Прозрачный лёд Малого Моря, торосы и ледяные наплески на скалах. Сезон: февраль–март, группа до 12 человек, от 78 000 ₽.">
+  <meta property="og:url" content="https://dane-it.github.io/sopka/tury/lyod/">
+  <meta property="og:image" content="https://dane-it.github.io/sopka/img/tury/lyod-wide-1280.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/sopka/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/sopka/assets/bebas-neue-CLKKsx40.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/sopka/assets/wix-madefor-display-BmT2ki5B.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Страницу тура или статьи Chrome открывает заранее, пока курсор на карточке: фото успевает загрузиться до перехода -->
+  <script type="speculationrules">{"prerender":[{"where":{"selector_matches":"main li a"},"eagerness":"moderate"}]}</script>
+  <script>
+    // До первой отрисовки: позже браузер уже снимет страницу для перехода
+    (() => {
+      const { documentElement: root, referrer } = document;
+      const { type } = performance.getEntriesByType('navigation')[0] ?? {};
+      root.toggleAttribute('data-returned', type === 'back_forward' || referrer.startsWith(location.origin + '/sopka/'));
+
+      // Фото карточки, которая ведёт на url, на время перехода получает имя фото страницы
+      const grow = (viewTransition, url) => {
+        if (!viewTransition || !url) return;
+        const { pathname } = new URL(url);
+        const photo = [...document.querySelectorAll('main li a')].filter((a) => a.pathname === pathname).map((a) => a.closest('li').querySelector('img'))
+          .find((img) => { const { top, bottom, left, right } = img?.getBoundingClientRect() ?? {}; return right > left && bottom > 0 && top < innerHeight && right > 0 && left < innerWidth; });
+        if (!photo) return;
+        const named = [[photo, 'page-photo'], [document.querySelector('.lead'), 'none']].filter(([element]) => element);
+        for (const [{ style }, name] of named) style.viewTransitionName = name;
+        viewTransition.finished.finally(() => { for (const [{ style }] of named) style.viewTransitionName = ''; });
+      };
+      addEventListener('pageswap', ({ viewTransition, activation }) => grow(viewTransition, activation?.entry.url));
+      addEventListener('pagereveal', ({ viewTransition }) => grow(viewTransition, window.navigation?.activation?.from?.url));
+    })();
+  </script>
+  <script type="module" crossorigin src="/sopka/assets/index-CUWMQp86.js"></script>
+  <link rel="stylesheet" crossorigin href="/sopka/assets/index-BdrKCMkX.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  
+  <header class="header">
+    <a class="header__logo" href="/sopka/" aria-label="SOPKA, на главную">
+      <span class="display">SOPKA</span><img src="/sopka/favicon.svg" alt="" width="64" height="64">
+    </a>
+    <nav class="header__nav" aria-label="Разделы">
+      <a href="/sopka/#tury">туры</a>
+      <a href="/sopka/#o-nas">о нас</a>
+      <a href="/sopka/#zhurnal">журнал</a>
+      <a class="button" href="#kontakty">связаться</a>
+    </nav>
+    <a class="header__favorites" href="/sopka/?napravlenie=izbrannoe#tury" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 3.9 12.6a5.2 5.2 0 0 1 7.4-7.4l.7.7.7-.7a5.2 5.2 0 0 1 7.4 7.4z"/></svg><span class="visually-hidden">Избранное:</span> <span data-favorites-count></span></a>
+    <button class="header__burger" type="button" data-open-menu aria-label="Открыть меню"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+  </header>
+  <dialog class="menu" id="site-menu" aria-label="Меню">
+    <div class="menu__inner">
+      <form method="dialog"><button class="menu__close" aria-label="Закрыть меню"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button></form>
+      <nav class="menu__nav" aria-label="Разделы">
+      <a class="display" href="/sopka/#tury">туры</a>
+      <a class="display" href="/sopka/#o-nas">о нас</a>
+      <a class="display" href="/sopka/#zhurnal">журнал</a>
+      </nav>
+      <a class="button menu__button" href="#kontakty">Связаться</a>
+    </div>
+  </dialog>
+  <main id="main">
+    <div class="lead lead--tour" id="lead">
+      <picture>
+        <source media="(max-aspect-ratio: 1/1)" srcset="/sopka/img/tury/lyod-card-480.webp 480w, /sopka/img/tury/lyod-card-640.webp 640w, /sopka/img/tury/lyod-card-960.webp 960w" sizes="max(100vw, 75vh)" width="960" height="1280">
+        <img class="lead__photo" src="/sopka/img/tury/lyod-wide-1920.webp" srcset="/sopka/img/tury/lyod-wide-1280.webp 1280w, /sopka/img/tury/lyod-wide-1920.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" alt="Торосы из прозрачного льда на замёрзшем Байкале" fetchpriority="high">
+      </picture>
+      <a class="lead__back" href="/sopka/?napravlenie=baikal#tury"><span aria-hidden="true">←</span> Байкал: все туры</a>
+      <h1 class="display">Лёд Байкала</h1>
+      <dl class="lead__facts"><div><dt>Сезон</dt><dd>февраль–март</dd></div><div><dt>Длительность</dt><dd>6 дней</dd></div><div><dt>Группа</dt><dd>до 12 человек</dd></div><div><dt>Цена</dt><dd>от 78 000 ₽</dd></div></dl>
+    </div>
+    <div class="tour">
+      <p class="tour__intro">В феврале и марте лёд на Малом Море толщиной около метра, а местами сквозь него видно трещины и пузыри на большой глубине. Ходим пешком и на судне на воздушной подушке, на машинах за пределы официальной переправы не выезжаем. Если спасатели закрывают лёд, остаёмся на берегу.</p>
+      <aside class="offer" aria-label="Цена и заявка">
+        <p class="offer__price">от 78 000 ₽</p>
+        <dl class="offer__facts"><div><dt>Длительность</dt><dd>6 дней</dd></div><div><dt>Сезон</dt><dd>февраль–март</dd></div><div><dt>Группа</dt><dd>до 12 человек</dd></div></dl>
+        <a class="button" href="#kontakty">Оставить заявку</a>
+        <button class="offer__heart" type="button" data-favorite="lyod" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 3.9 12.6a5.2 5.2 0 0 1 7.4-7.4l.7.7.7-.7a5.2 5.2 0 0 1 7.4 7.4z"/></svg>В избранное</button>
+      </aside>
+      <section class="tour__days">
+        <h2 class="display">Программа по дням</h2>
+        <ol class="program">
+          <li>
+            <p class="program__day">День <b class="display">1</b></p>
+            <div><h3>Дорога на Ольхон</h3><p>Выезжаем из Иркутска утром, до Хужира пять-шесть часов с остановками. Через пролив переправляемся так, как разрешено в этот день.</p></div>
+          </li>
+          <li>
+            <p class="program__day">День <b class="display">2</b></p>
+            <div><h3>Первый выход на лёд</h3><p>Надеваем ледоступы, гид объясняет, как обходить трещины. Гуляем у берега возле мыса Бурхан до заката.</p></div>
+          </li>
+          <li>
+            <p class="program__day">Дни <b class="display">3–4</b></p>
+            <div><h3>Огой и поля торосов</h3><p>На судне на воздушной подушке идём к острову Огой и туда, где лёд встал торосами. Между выходами греемся на берегу и обедаем горячим.</p></div>
+          </li>
+          <li>
+            <p class="program__day">День <b class="display">5</b></p>
+            <div><h3>День в запасе</h3><p>Он нужен на случай ветра или метели. Если не понадобился, возвращаемся на самое удачное место или идём в баню.</p></div>
+          </li>
+          <li>
+            <p class="program__day">День <b class="display">6</b></p>
+            <div><h3>Возвращение в Иркутск</h3><p>Выезжаем после завтрака и к вечеру будем в городе. Обратный самолёт берите на следующий день.</p></div>
+          </li>
+        </ol>
+      </section>
+      <img class="tour__view" src="/sopka/img/napravleniya/baikal-1440.webp" srcset="/sopka/img/napravleniya/baikal-720.webp 720w, /sopka/img/napravleniya/baikal-1440.webp 1440w" sizes="(max-width: 1023px) 92vw, 760px" width="1440" height="960" alt="Чайник над костром на галечном берегу Байкала" loading="lazy">
+      <section class="tour__lists">
+        <div>
+          <h2 class="display">Что входит</h2>
+          <ul><li>Дорога из Иркутска и обратно</li><li>Пять ночей в гостевом доме на Ольхоне</li><li>Завтраки, ужины и горячие обеды на выходах</li><li>Судно на воздушной подушке</li><li>Ледоступы</li><li>Гид и разрешения национального парка</li></ul>
+        </div>
+        <div>
+          <h2 class="display">Что не входит</h2>
+          <ul><li>Билеты до Иркутска</li><li>Ночёвка в Иркутске</li><li>Страховка</li></ul>
+        </div>
+      </section>
+      <section class="tour__fit">
+        <h2 class="display">Кому подойдёт</h2>
+        <p class="tour__level">Нагрузка: <b>Средняя</b> <span aria-hidden="true"><i data-on></i><i data-on></i><i data-on></i><i></i><i></i></span></p>
+        <p>Прогулки по три-четыре часа, но на морозе, на ветру и по скользкому. Подойдёт тем, кто спокойно примет отмену выхода: последнее слово за погодой и спасателями.</p>
+      </section>
+    </div>
+    <section class="others" aria-labelledby="others-title">
+      <div>
+        <h2 class="display giant" id="others-title">Байкал</h2>
+        <p>Ещё два тура в этом направлении</p>
+        <a class="more" href="/sopka/?napravlenie=baikal#tury">Все туры <span>→</span></a>
+      </div>
+      <ul>
+        <li class="card" data-tour="olkhon" data-direction="baikal">
+          <div class="card__face">
+            <img src="/sopka/img/tury/olkhon-card-960.webp" srcset="/sopka/img/tury/olkhon-card-480.webp 480w, /sopka/img/tury/olkhon-card-640.webp 640w, /sopka/img/tury/olkhon-card-960.webp 960w" sizes="auto, (max-width: 767px) 46vw, (max-width: 1699px) 26vw, 340px" width="960" height="1280" alt="" loading="lazy">
+            <h3 class="card__name"><a href="/sopka/tury/olkhon/">Ольхон</a></h3>
+            <button class="heart" type="button" data-favorite="olkhon" aria-pressed="false" aria-label="В избранное: Ольхон"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 3.9 12.6a5.2 5.2 0 0 1 7.4-7.4l.7.7.7-.7a5.2 5.2 0 0 1 7.4 7.4z"/></svg></button>
+          </div>
+          <div class="card__more">
+            <p class="card__price">5 дней · от 59 000 ₽</p>
+            <p class="card__text">Степь, сосны и скалы самого большого острова на Байкале.</p>
+            <p class="more" aria-hidden="true">Подробнее <span>→</span></p>
+          </div>
+        </li>
+        <li class="card" data-tour="tropa" data-direction="baikal">
+          <div class="card__face">
+            <img src="/sopka/img/tury/tropa-card-960.webp" srcset="/sopka/img/tury/tropa-card-480.webp 480w, /sopka/img/tury/tropa-card-640.webp 640w, /sopka/img/tury/tropa-card-960.webp 960w" sizes="auto, (max-width: 767px) 46vw, (max-width: 1699px) 26vw, 340px" width="960" height="1280" alt="" loading="lazy">
+            <h3 class="card__name"><a href="/sopka/tury/tropa/">Байкальская тропа</a></h3>
+            <button class="heart" type="button" data-favorite="tropa" aria-pressed="false" aria-label="В избранное: Байкальская тропа"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 3.9 12.6a5.2 5.2 0 0 1 7.4-7.4l.7.7.7-.7a5.2 5.2 0 0 1 7.4 7.4z"/></svg></button>
+          </div>
+          <div class="card__more">
+            <p class="card__price">7 дней · от 54 000 ₽</p>
+            <p class="card__text">Около шестидесяти километров пешком вдоль берега. Палатки и еду везёт катер.</p>
+            <p class="more" aria-hidden="true">Подробнее <span>→</span></p>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section class="contacts" id="kontakty" aria-labelledby="kontakty-title">
+      <img class="contacts__photo" src="/sopka/img/kontakty-1920.webp" srcset="/sopka/img/kontakty-1280.webp 1280w, /sopka/img/kontakty-1920.webp 1920w" sizes="max(100vw, 1280px)" width="1920" height="1080" alt="" loading="lazy">
+      <h2 class="display giant" id="kontakty-title">Контакты</h2>
+      <div class="contacts__panel">
+        <form class="form" aria-labelledby="kontakty-form" novalidate>
+          <h3 id="kontakty-form">Расскажите, куда хотите</h3>
+          <p class="form__hours">Отвечаем каждый день с 9 до 21 по Москве.</p>
+          <div class="form__fields">
+            <div class="field">
+              <label for="name">Имя</label>
+              <input id="name" name="name" required aria-invalid="false" type="text" autocomplete="name" maxlength="80" enterkeyhint="next">
+              <p class="field__error" id="name-error"></p>
+            </div>
+            <div class="field">
+              <label for="contact">Телефон или почта</label>
+              <input id="contact" name="contact" required aria-invalid="false" type="text" inputmode="email" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="120" enterkeyhint="send">
+              <p class="field__error" id="contact-error"></p>
+            </div>
+            <div class="field">
+              <label for="tour">Тур</label>
+              <select id="tour" name="tour">
+                <option value="">Пока выбираю</option>
+                <optgroup label="Камчатка"><option value="tolbachik">Толбачик</option><option value="avacha">Авачинская бухта</option><option value="kurilskoe">Курильское озеро</option></optgroup>
+                <optgroup label="Байкал"><option value="lyod" selected>Лёд Байкала</option><option value="olkhon">Ольхон</option><option value="tropa">Байкальская тропа</option></optgroup>
+                <optgroup label="Карелия"><option value="shkhery">Ладожские шхеры</option><option value="ruskeala">Рускеала</option><option value="beloe-more">Белое море</option></optgroup>
+                <optgroup label="Кольский"><option value="teriberka">Териберка</option><option value="khibiny">Хибины</option><option value="rybachiy">Рыбачий</option></optgroup>
+              </select>
+            </div>
+            <button class="button" type="submit" disabled>Оставить заявку</button>
+          </div>
+          <p class="form__off">Форма работает только с включённым JavaScript.</p>
+          <p class="form__demo">Демонстрация: заявка никуда не отправится</p>
+          <p class="visually-hidden" role="status"></p>
+        </form>
+        <div class="contacts__done" tabindex="-1" hidden>
+          <h3>Это демо, заявка никуда не ушла</h3>
+          <p>Агентства SOPKA не существует, это работа для портфолио. Имя и контакт не отправлены и не сохранены.</p>
+          <button class="button" type="button" data-again>Заполнить ещё раз</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <nav class="footer__links" aria-label="Все разделы">
+      <div class="footer__column">
+        <p class="footer__title" id="footer-tury">Направления</p>
+        <ul aria-labelledby="footer-tury">
+          <li><a href="/sopka/?napravlenie=kamchatka#tury">Камчатка</a></li>
+          <li><a href="/sopka/?napravlenie=baikal#tury">Байкал</a></li>
+          <li><a href="/sopka/?napravlenie=karelia#tury">Карелия</a></li>
+          <li><a href="/sopka/?napravlenie=kolskiy#tury">Кольский</a></li>
+        </ul>
+      </div>
+      <div class="footer__column">
+        <p class="footer__title" id="footer-sopka">Компания</p>
+        <ul aria-labelledby="footer-sopka">
+          <li><a href="/sopka/#o-nas">О нас</a></li>
+          <li><a href="#kontakty">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer__column">
+        <p class="footer__title" id="footer-zhurnal">Журнал</p>
+        <ul aria-labelledby="footer-zhurnal">
+          <li><a href="/sopka/stati/pervyy-raz-na-kamchatku/">Первый раз на Камчатку</a></li>
+          <li><a href="/sopka/stati/kak-snimat-lyod/">Как снимать лёд Байкала</a></li>
+          <li><a href="/sopka/stati/siyanie/">Почему мы не обещаем северное сияние</a></li>
+          <li><a href="/sopka/stati/chto-vzyat-na-rybachiy/">Что взять с собой на Рыбачий</a></li>
+          <li><a href="/sopka/stati/karelia-za-vyhodnye/">Карелия за выходные</a></li>
+        </ul>
+      </div>
+    </nav>
+    <a class="footer__logo" href="/sopka/" aria-label="SOPKA, на главную"><img src="/sopka/favicon.svg" alt="" width="64" height="64"></a>
+    <p class="footer__copy">© 2026 SOPKA</p>
+  </footer>
+</body>
+</html>

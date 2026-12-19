@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Разрешение на переход между страницами. Здесь, а не в стилях: страницу могут показать раньше, чем загрузятся стили -->
+  <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+  
+  <meta name="robots" content="noindex">
+  <title>Такой страницы нет | SOPKA</title>
+  <meta name="description" content="Страница не нашлась. Вернитесь на главную SOPKA: там все туры и статьи.">
+
+  <link rel="canonical" href="https://dane-it.github.io/sopka/404.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Такой страницы нет | SOPKA">
+  <meta property="og:description" content="Страница не нашлась. Вернитесь на главную SOPKA: там все туры и статьи.">
+  <meta property="og:url" content="https://dane-it.github.io/sopka/404.html">
+  <meta property="og:image" content="https://dane-it.github.io/sopka/img/404-1280.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/sopka/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/sopka/assets/bebas-neue-CLKKsx40.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/sopka/assets/wix-madefor-display-BmT2ki5B.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Страницу тура или статьи Chrome открывает заранее, пока курсор на карточке: фото успевает загрузиться до перехода -->
+  <script type="speculationrules">{"prerender":[{"where":{"selector_matches":"main li a"},"eagerness":"moderate"}]}</script>
+  <script>
+    // До первой отрисовки: позже браузер уже снимет страницу для перехода
+    (() => {
+      const { documentElement: root, referrer } = document;
+      const { type } = performance.getEntriesByType('navigation')[0] ?? {};
+      root.toggleAttribute('data-returned', type === 'back_forward' || referrer.startsWith(location.origin + '/sopka/'));
+
+      // Фото карточки, которая ведёт на url, на время перехода получает имя фото страницы
+      const grow = (viewTransition, url) => {
+        if (!viewTransition || !url) return;
+        const { pathname } = new URL(url);
+        const photo = [...document.querySelectorAll('main li a')].filter((a) => a.pathname === pathname).map((a) => a.closest('li').querySelector('img'))
+          .find((img) => { const { top, bottom, left, right } = img?.getBoundingClientRect() ?? {}; return right > left && bottom > 0 && top < innerHeight && right > 0 && left < innerWidth; });
+        if (!photo) return;
+        const named = [[photo, 'page-photo'], [document.querySelector('.lead'), 'none']].filter(([element]) => element);
+        for (const [{ style }, name] of named) style.viewTransitionName = name;
+        viewTransition.finished.finally(() => { for (const [{ style }] of named) style.viewTransitionName = ''; });
+      };
+      addEventListener('pageswap', ({ viewTransition, activation }) => grow(viewTransition, activation?.entry.url));
+      addEventListener('pagereveal', ({ viewTransition }) => grow(viewTransition, window.navigation?.activation?.from?.url));
+    })();
+  </script>
+  <script type="module" crossorigin src="/sopka/assets/index-CUWMQp86.js"></script>
+  <link rel="stylesheet" crossorigin href="/sopka/assets/index-BdrKCMkX.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  
+  <main class="lost" id="main">
+    <img class="lost__photo" src="/sopka/img/404-1920.webp" srcset="/sopka/img/404-1280.webp 1280w, /sopka/img/404-1920.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" alt="" fetchpriority="high">
+    <div class="lost__panel">
+      <h1><span class="lost__digits display">404</span> Такой страницы нет</h1>
+      <a class="button" href="/sopka/">На главную</a>
+    </div>
+  </main>
+</body>
+</html>
